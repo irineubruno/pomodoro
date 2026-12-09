@@ -4,15 +4,17 @@ Um temporizador Pomodoro para Linux Desktop, criado com Flutter e Material 3.
 Ele ajuda a organizar ciclos de concentração e descanso em uma interface escura,
 simples e adaptável a diferentes tamanhos de janela.
 
+![Tela de foco do Pomodoro](docs/images/01-foco.png)
+
+Veja as [telas e o guia de uso](docs/GUIA.md).
+
 ## Recursos
 
 - Temporizador de foco de 25 minutos.
-- Pausa curta de 5 minutos e pausa longa de 15 minutos.
+- Pausa curta de 5 minutos.
 - Iniciar, pausar e reiniciar a sessão atual.
 - Troca manual entre os modos de foco e pausa.
 - Alternância automática ao terminar uma sessão.
-- Pausa longa a cada quatro sessões de foco concluídas.
-- Contador de sessões finalizadas durante a execução do aplicativo.
 
 ## Requisitos
 
@@ -96,7 +98,6 @@ pubspec.yaml           Metadados e dependências do Flutter
 1. Inicie uma sessão de **Foco** de 25 minutos.
 2. Ao terminar, o app seleciona uma **Pausa curta** de 5 minutos.
 3. Depois da pausa, um novo ciclo de foco é preparado.
-4. A cada quatro sessões de foco concluídas, a próxima pausa será a **Pausa longa** de 15 minutos.
 
 O próximo temporizador é preparado automaticamente, mas não inicia sozinho. Isso permite decidir quando começar a nova sessão.
 
