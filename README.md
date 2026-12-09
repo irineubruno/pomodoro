@@ -4,6 +4,8 @@ Um temporizador Pomodoro para Linux Desktop, criado com Flutter e Material 3.
 Ele ajuda a organizar ciclos de concentração e descanso em uma interface escura,
 simples e adaptável a diferentes tamanhos de janela.
 
+Desenvolvido por [irineubruno](https://github.com/irineubruno).
+
 ![Tela de foco do Pomodoro](docs/images/01-foco.png)
 
 Veja as [telas e o guia de uso](docs/GUIA.md).
